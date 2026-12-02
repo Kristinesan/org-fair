@@ -28,7 +28,7 @@ class SanityEventSource implements EventSource {
   Future<List<FairEvent>> fetchEvents() async {
     final uri = Uri.https('$projectId.apicdn.sanity.io');
     final headers = <String, String>{};
-    final json = await getJson(client, uri, cms: name, headers: headers);
+    await getJson(client, uri, cms: name, headers: headers);
 
     return const [];
   }

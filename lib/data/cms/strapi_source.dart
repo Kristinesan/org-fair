@@ -19,7 +19,7 @@ class StrapiEventSource implements EventSource {
   Future<List<FairEvent>> fetchEvents() async {
     final uri = Uri.parse(baseUrl);
     final headers = <String, String>{};
-    final json = await getJson(client, uri, cms: name, headers: headers);
+    await getJson(client, uri, cms: name, headers: headers);
 
     return const [];
   }
